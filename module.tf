@@ -7,3 +7,6 @@ module {
     source = "./modules/s3-bucket"
 }
 
+module {
+    source = "./modules/vpc"
+}   
